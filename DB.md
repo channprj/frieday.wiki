@@ -22,3 +22,6 @@ DB 작업이 들어간 개발을 완료하고 나면 schema 설정도 따로 익
 <br />
 `db:setup`은 db:create --> db:schema:load --> db:seed 을 수행하고,<br />
 `db:reset`은 db:drop --> db:setup 을 수행함.
+<br />
+<br />
+레일즈 기본 데이터베이스인 sqlite3는 서버 설정이 필요없는 serverless 데이터베이스로 트랜잭션이 가능한 관계형데이터베이스(RDBMS)이다. 따라서 데이터베이스를 생성하는 과정이 필요없지만, 우리가 사용하는 MariaDB 같은 경우는 처음에 db:create 작업을 해 주어야 한다.
