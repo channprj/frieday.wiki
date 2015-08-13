@@ -3,4 +3,8 @@
 직면했던 문제 및 해결방법도 공유해서 같은 어려움을 겪지 않았으면 좋겠습니다.
 
 * [레일즈 개발에 유용한 링크 모음](https://github.com/channprj/frieday/wiki/레일즈-개발에-유용한-링크-모음)
+<br />
+<br />
+
+### DB
 * [개발서버와 메인서버간 코드 수정내용을 동기화하면서 발생하는 DB 문제](https://github.com/channprj/frieday/wiki/DB)
