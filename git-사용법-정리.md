@@ -39,4 +39,4 @@ _frieday_ 에서 사용하는 git repository 에서는 _git flow_를 최대한 �
   - untracked 파일 제거
     - `$ git clean -f` : 파일 제거
     - `$ git clean -f -d` : 파일, 디렉토리 제거
-  - 참조블로그 : [git 작업취소](http://ecogeo.tistory.com/276)
+  - 참조 [git 작업취소](http://ecogeo.tistory.com/276)
