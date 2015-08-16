@@ -1,5 +1,5 @@
 
-### git 사용법 정리
+### git repository 관리 기준
 
 기본적인 git의 개념, 명령어와 관련된 내용은 [pro git 2  한글번역본](https://git-scm.com/book/ko/v2) 을 참조한다.
 _frieday_ 에서 사용하는 git repository 에서는 _git flow_를 최대한 지키려고 노력하고 있다.
