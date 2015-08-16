@@ -9,10 +9,15 @@
 ### Git
 * [git 사용법 정리](https://github.com/channprj/frieday/wiki/git-사용법-정리)<br />
 <br />
+<br />
 
 ### DB
 * [개발서버와 메인서버간 코드 수정내용을 동기화하면서 발생하는 DB 문제](https://github.com/channprj/frieday/wiki/git으로-코드를-동기화하면서-발생했던-DB-문제)
 <br />
+<br />
 
 ### CSS
 [레일즈에서 Bootstrap Override하기](https://github.com/channprj/frieday/wiki/레일즈에서-Bootstrap-Override-하기)
+<br />
+<br />
+
