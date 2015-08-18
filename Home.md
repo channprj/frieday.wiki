@@ -7,7 +7,7 @@
 <br />
 
 ### Git
-* [git 사용법 정리](https://github.com/channprj/frieday/wiki/git-사용법-정리)<br />
+* [git 사용법 정리](https://github.com/channprj/frieday/wiki/git-사용법-정리)
 <br />
 <br />
 
