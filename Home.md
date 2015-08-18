@@ -2,7 +2,7 @@
 각자 개발하면서 공유하면 좋을 정보와 링크를 공유하기 위해 만들었습니다.<br />
 직면했던 문제 및 해결방법도 공유해서 같은 어려움을 겪지 않았으면 좋겠습니다.<br />
 * [코딩 컨벤션(작성중)](https://github.com/channprj/frieday/wiki/코딩-컨벤션)<br />
-* [레일즈 개발에 유용한 링크 모음](https://github.com/channprj/frieday/wiki/레일즈-개발에-유용한-링크-모음)<br />
+* [레일즈 개발에 유용한 링크 모음](https://github.com/channprj/frieday/wiki/링크-모음)<br />
 <br />
 <br />
 
