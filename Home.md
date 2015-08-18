@@ -21,8 +21,12 @@
 <br />
 <br />
 
+### Rails
+* [Turbolink에 대한 설명과 문제 및 해결책](https://github.com/channprj/frieday/wiki/Turbolink에-대한-설명과-문제-및-해결책)
+<br />
+<br />
+
 ### Open Source
 * [Rails에 Owl Carousel 적용하기](https://github.com/channprj/frieday/wiki/Rails에-Owl-Carousel-적용하기)
 <br />
 <br />
-
