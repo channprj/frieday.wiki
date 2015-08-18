@@ -17,7 +17,12 @@
 <br />
 
 ### CSS
-[레일즈에서 Bootstrap Override하기](https://github.com/channprj/frieday/wiki/레일즈에서-Bootstrap-Override-하기)
+* [레일즈에서 Bootstrap Override하기](https://github.com/channprj/frieday/wiki/레일즈에서-Bootstrap-Override-하기)
+<br />
+<br />
+
+### Open Source
+* [Rails에 Owl Carousel 적용하기](https://github.com/channprj/frieday/wiki/Rails에-Owl-Carousel-적용하기)
 <br />
 <br />
 
